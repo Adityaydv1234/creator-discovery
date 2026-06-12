@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+anthropic
+sentence-transformers
+rank-bm25
+numpy<2
+scikit-learn
+faker
+pydantic
+python-dotenv
+requests
+jupyter
